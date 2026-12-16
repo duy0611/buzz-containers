@@ -2,3 +2,5 @@
 .dev/
 # worktree
 .worktrees/
+# local plan files
+PLANS/
